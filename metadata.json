@@ -1,0 +1,7 @@
+{
+  "name": "Desgenerasi",
+  "description": "A platform connecting clients with professional designers, featuring advanced communication tools, automated briefs, secure transactions, and a vibrant creative community.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
